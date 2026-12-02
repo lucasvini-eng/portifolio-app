@@ -20,7 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
             desc: "Sistema web desenvolvido para auxiliar microempreendedores individuais (MEIs) e pequenas empresas no controle e gerenciamento de suas despesas.",
             tech: ["Angular", "Java", "Spring Boot", "PostgreSQL", "Typescript", "Docker"],
             codeUrl: "https://lucasvini-eng.github.io/aviso-caos-no.c-digo/",
-            systemDesignUrl: "https://lucasvini-eng.github.io/aviso-caos-no.c-digo/",
+            systemDesignUrl: "https://lucasvini-eng.github.io/pem-lvs-systemdesign/",
             demoUrl: "https://lucasvini-eng.github.io/aviso-caos-no.c-digo/"
         },
         {
